@@ -1,0 +1,38 @@
+__pycache__/
+.DS_Store
+*.pyc
+tex/*.aux
+tex/*.log
+tex/*.out
+tex/*.blg
+tex/*.synctex.gz
+tex/*.fls
+tex/*.fdb_latexmk
+.feynman/
+arxiv/*.aux
+arxiv/*.log
+arxiv/*.out
+arxiv/*.blg
+texput.log
+arxiv/texput.log
+arxiv/submission/
+arxiv/*-arxiv.tar.gz
+arxiv/*-arxiv.zip
+dist/
+.private/
+.pi-subagents/
+RESULTS.md
+CHANGELOG.md
+AGENTS.md
+CLAUDE.md
+
+# internal working material (not published)
+notes/
+outputs/
+# Local-only submission work and archives.
+quantitative-finance/
+# All preliminary material is local-only, including similarly named archives.
+preliminary/
+preliminary-*/
+preliminary_*/
+.venv/
