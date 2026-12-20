@@ -50,39 +50,6 @@
 \providecommand \BibitemShut  [1]{\csname bibitem#1\endcsname}%
 \let\auto@bib@innerbib\@empty
 %</preamble>
-\bibitem [{\citenamefont {Obizhaeva}\ and\ \citenamefont
-  {Wang}(2013)}]{ObizhaevaWang2013}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~A.}\ \bibnamefont
-  {Obizhaeva}}\ and\ \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
-  {Wang}},\ }\bibfield  {title} {\bibinfo {title} {Optimal trading strategy and
-  supply/demand dynamics},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
-  {journal} {Journal of Financial Markets}\ }\textbf {\bibinfo {volume} {16}},\
-  \bibinfo {pages} {1} (\bibinfo {year} {2013})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Bouchaud}\ \emph {et~al.}(2004)\citenamefont
-  {Bouchaud}, \citenamefont {Gefen}, \citenamefont {Potters},\ and\
-  \citenamefont {Wyart}}]{BouchaudGefenPottersWyart2004}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.-P.}\ \bibnamefont
-  {Bouchaud}}, \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont {Gefen}},
-  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Potters}},\ and\ \bibinfo
-  {author} {\bibfnamefont {M.}~\bibnamefont {Wyart}},\ }\bibfield  {title}
-  {\bibinfo {title} {Fluctuations and response in financial markets: The subtle
-  nature of `random' price changes},\ }\href@noop {} {\bibfield  {journal}
-  {\bibinfo  {journal} {Quantitative Finance}\ }\textbf {\bibinfo {volume}
-  {4}},\ \bibinfo {pages} {176} (\bibinfo {year} {2004})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Bouchaud}\ \emph {et~al.}(2006)\citenamefont
-  {Bouchaud}, \citenamefont {Kockelkoren},\ and\ \citenamefont
-  {Potters}}]{BouchaudKockelkorenPotters2006}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.-P.}\ \bibnamefont
-  {Bouchaud}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
-  {Kockelkoren}},\ and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
-  {Potters}},\ }\bibfield  {title} {\bibinfo {title} {Random walks, liquidity
-  molasses and critical response in financial markets},\ }\href
-  {https://doi.org/10.1080/14697680500397623} {\bibfield  {journal} {\bibinfo
-  {journal} {Quantitative Finance}\ }\textbf {\bibinfo {volume} {6}},\ \bibinfo
-  {pages} {115} (\bibinfo {year} {2006})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {{The Options Industry Council}}()}]{OICVega}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibnamefont {{The Options Industry
@@ -90,68 +57,6 @@
   {howpublished}
   {\url{https://www.optionseducation.org/advancedconcepts/vega}},\ \bibinfo
   {note} {accessed September 26, 2026}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Wiener}(1949)}]{Wiener1949}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
-  {Wiener}},\ }\href@noop {} {\emph {\bibinfo {title} {Extrapolation,
-  Interpolation and Smoothing of Stationary Time Series}}}\ (\bibinfo
-  {publisher} {Technology Press of MIT and John Wiley},\ \bibinfo {year}
-  {1949})\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Whittle}(1963)}]{Whittle1963}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
-  {Whittle}},\ }\href@noop {} {\emph {\bibinfo {title} {Prediction and
-  Regulation by Linear Least-Square Methods}}}\ (\bibinfo  {publisher} {English
-  Universities Press},\ \bibinfo {year} {1963})\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Staffans}(1995)}]{Staffans1995}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {O.~J.}\ \bibnamefont
-  {Staffans}},\ }\bibfield  {title} {\bibinfo {title} {Quadratic optimal
-  control of stable systems through spectral factorization},\ }\href
-  {https://doi.org/10.1007/BF01210206} {\bibfield  {journal} {\bibinfo
-  {journal} {Mathematics of Control, Signals, and Systems}\ }\textbf {\bibinfo
-  {volume} {8}},\ \bibinfo {pages} {167} (\bibinfo {year} {1995})}\BibitemShut
-  {NoStop}%
-\bibitem [{\citenamefont {Subba~Rao}\ and\ \citenamefont
-  {Yang}(2022)}]{SubbaRaoYang2022}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
-  {Subba~Rao}}\ and\ \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
-  {Yang}},\ }\href {https://arxiv.org/abs/2107.04994v2} {\bibinfo {title} {A
-  prediction perspective on the {Wiener--Hopf} equations for time series}}
-  (\bibinfo {year} {2022}),\ \bibinfo {note} {arXiv:2107.04994v2}\BibitemShut
-  {NoStop}%
-\bibitem [{\citenamefont {G{\^a}rleanu}\ and\ \citenamefont
-  {Pedersen}(2013)}]{GarleanuPedersen2013}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
-  {G{\^a}rleanu}}\ and\ \bibinfo {author} {\bibfnamefont {L.~H.}\ \bibnamefont
-  {Pedersen}},\ }\bibfield  {title} {\bibinfo {title} {Dynamic trading with
-  predictable returns and transaction costs},\ }\href@noop {} {\bibfield
-  {journal} {\bibinfo  {journal} {Journal of Finance}\ }\textbf {\bibinfo
-  {volume} {68}},\ \bibinfo {pages} {2309} (\bibinfo {year}
-  {2013})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {G{\^a}rleanu}\ and\ \citenamefont
-  {Pedersen}(2016)}]{GarleanuPedersen2016}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
-  {G{\^a}rleanu}}\ and\ \bibinfo {author} {\bibfnamefont {L.~H.}\ \bibnamefont
-  {Pedersen}},\ }\bibfield  {title} {\bibinfo {title} {Dynamic portfolio choice
-  with frictions},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal}
-  {Journal of Economic Theory}\ }\textbf {\bibinfo {volume} {165}},\ \bibinfo
-  {pages} {487} (\bibinfo {year} {2016})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Forde}\ \emph {et~al.}(2022)\citenamefont {Forde},
-  \citenamefont {S{\'a}nchez-Betancourt},\ and\ \citenamefont
-  {Smith}}]{FordeSanchezSmith2022}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
-  {Forde}}, \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont
-  {S{\'a}nchez-Betancourt}},\ and\ \bibinfo {author} {\bibfnamefont
-  {B.}~\bibnamefont {Smith}},\ }\bibfield  {title} {\bibinfo {title} {Optimal
-  trade execution for {G}aussian signals with power-law resilience},\
-  }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {Quantitative
-  Finance}\ }\textbf {\bibinfo {volume} {22}},\ \bibinfo {pages} {585}
-  (\bibinfo {year} {2022})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Markowitz}(1952)}]{Markowitz1952}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
@@ -184,6 +89,34 @@
   {https://doi.org/10.2307/1926560} {\bibfield  {journal} {\bibinfo  {journal}
   {Review of Economics and Statistics}\ }\textbf {\bibinfo {volume} {51}},\
   \bibinfo {pages} {247} (\bibinfo {year} {1969})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Henry}\ and\ \citenamefont
+  {Bouchaud}(2007)}]{HenryBouchaud2007}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Henry}}\ and\ \bibinfo {author} {\bibfnamefont {J.-P.}\ \bibnamefont
+  {Bouchaud}},\ }\href@noop {} {\emph {\bibinfo {title} {{Fr\'equence optimale
+  \`a laquelle suivre un pr\'edicteur}}}},\ \bibinfo {type} {Unpublished
+  internal report}\ (\bibinfo  {institution} {Capital Fund Management},\
+  \bibinfo {year} {2007})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {G{\^a}rleanu}\ and\ \citenamefont
+  {Pedersen}(2013)}]{GarleanuPedersen2013}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {G{\^a}rleanu}}\ and\ \bibinfo {author} {\bibfnamefont {L.~H.}\ \bibnamefont
+  {Pedersen}},\ }\bibfield  {title} {\bibinfo {title} {Dynamic trading with
+  predictable returns and transaction costs},\ }\href@noop {} {\bibfield
+  {journal} {\bibinfo  {journal} {Journal of Finance}\ }\textbf {\bibinfo
+  {volume} {68}},\ \bibinfo {pages} {2309} (\bibinfo {year}
+  {2013})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {G{\^a}rleanu}\ and\ \citenamefont
+  {Pedersen}(2016)}]{GarleanuPedersen2016}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {G{\^a}rleanu}}\ and\ \bibinfo {author} {\bibfnamefont {L.~H.}\ \bibnamefont
+  {Pedersen}},\ }\bibfield  {title} {\bibinfo {title} {Dynamic portfolio choice
+  with frictions},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal}
+  {Journal of Economic Theory}\ }\textbf {\bibinfo {volume} {165}},\ \bibinfo
+  {pages} {487} (\bibinfo {year} {2016})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Bertsimas}\ and\ \citenamefont
   {Lo}(1998)}]{BertsimasLo1998}%
   \BibitemOpen
@@ -215,15 +148,6 @@
   {\bibinfo  {journal} {Mathematical Finance}\ }\textbf {\bibinfo {volume}
   {22}},\ \bibinfo {pages} {445} (\bibinfo {year} {2012})}\BibitemShut
   {NoStop}%
-\bibitem [{\citenamefont {Henry}\ and\ \citenamefont
-  {Bouchaud}(2007)}]{HenryBouchaud2007}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
-  {Henry}}\ and\ \bibinfo {author} {\bibfnamefont {J.-P.}\ \bibnamefont
-  {Bouchaud}},\ }\href@noop {} {\emph {\bibinfo {title} {{Fr\'equence optimale
-  \`a laquelle suivre un pr\'edicteur}}}},\ \bibinfo {type} {Unpublished
-  internal report}\ (\bibinfo  {institution} {Capital Fund Management},\
-  \bibinfo {year} {2007})\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Lehalle}\ and\ \citenamefont
   {Neuman}(2019)}]{LehalleNeuman2019}%
   \BibitemOpen
@@ -242,6 +166,18 @@
   trading with temporary and transient price impact},\ }\href@noop {}
   {\bibfield  {journal} {\bibinfo  {journal} {SIAM Journal on Financial
   Mathematics}\ }\textbf {\bibinfo {volume} {13}},\ \bibinfo {pages} {551}
+  (\bibinfo {year} {2022})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Forde}\ \emph {et~al.}(2022)\citenamefont {Forde},
+  \citenamefont {S{\'a}nchez-Betancourt},\ and\ \citenamefont
+  {Smith}}]{FordeSanchezSmith2022}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Forde}}, \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont
+  {S{\'a}nchez-Betancourt}},\ and\ \bibinfo {author} {\bibfnamefont
+  {B.}~\bibnamefont {Smith}},\ }\bibfield  {title} {\bibinfo {title} {Optimal
+  trade execution for {G}aussian signals with power-law resilience},\
+  }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {Quantitative
+  Finance}\ }\textbf {\bibinfo {volume} {22}},\ \bibinfo {pages} {585}
   (\bibinfo {year} {2022})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Abi~Jaber}\ and\ \citenamefont
   {Neuman}(2025)}]{AbiJaberNeuman2025}%
@@ -265,6 +201,70 @@
   {Mathematical Finance}\ }\href {https://doi.org/10.1111/mafi.70025}
   {10.1111/mafi.70025} (\bibinfo {year} {2026}),\ \bibinfo {note}
   {arXiv:2403.10273}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Wiener}(1949)}]{Wiener1949}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Wiener}},\ }\href@noop {} {\emph {\bibinfo {title} {Extrapolation,
+  Interpolation and Smoothing of Stationary Time Series}}}\ (\bibinfo
+  {publisher} {Technology Press of MIT and John Wiley},\ \bibinfo {year}
+  {1949})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Whittle}(1963)}]{Whittle1963}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {Whittle}},\ }\href@noop {} {\emph {\bibinfo {title} {Prediction and
+  Regulation by Linear Least-Square Methods}}}\ (\bibinfo  {publisher} {English
+  Universities Press},\ \bibinfo {year} {1963})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Staffans}(1995)}]{Staffans1995}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {O.~J.}\ \bibnamefont
+  {Staffans}},\ }\bibfield  {title} {\bibinfo {title} {Quadratic optimal
+  control of stable systems through spectral factorization},\ }\href
+  {https://doi.org/10.1007/BF01210206} {\bibfield  {journal} {\bibinfo
+  {journal} {Mathematics of Control, Signals, and Systems}\ }\textbf {\bibinfo
+  {volume} {8}},\ \bibinfo {pages} {167} (\bibinfo {year} {1995})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Subba~Rao}\ and\ \citenamefont
+  {Yang}(2022)}]{SubbaRaoYang2022}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Subba~Rao}}\ and\ \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Yang}},\ }\href {https://arxiv.org/abs/2107.04994v2} {\bibinfo {title} {A
+  prediction perspective on the {Wiener--Hopf} equations for time series}}
+  (\bibinfo {year} {2022}),\ \bibinfo {note} {arXiv:2107.04994v2}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Bouchaud}\ \emph {et~al.}(2004)\citenamefont
+  {Bouchaud}, \citenamefont {Gefen}, \citenamefont {Potters},\ and\
+  \citenamefont {Wyart}}]{BouchaudGefenPottersWyart2004}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.-P.}\ \bibnamefont
+  {Bouchaud}}, \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont {Gefen}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Potters}},\ and\ \bibinfo
+  {author} {\bibfnamefont {M.}~\bibnamefont {Wyart}},\ }\bibfield  {title}
+  {\bibinfo {title} {Fluctuations and response in financial markets: The subtle
+  nature of `random' price changes},\ }\href@noop {} {\bibfield  {journal}
+  {\bibinfo  {journal} {Quantitative Finance}\ }\textbf {\bibinfo {volume}
+  {4}},\ \bibinfo {pages} {176} (\bibinfo {year} {2004})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Obizhaeva}\ and\ \citenamefont
+  {Wang}(2013)}]{ObizhaevaWang2013}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~A.}\ \bibnamefont
+  {Obizhaeva}}\ and\ \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Wang}},\ }\bibfield  {title} {\bibinfo {title} {Optimal trading strategy and
+  supply/demand dynamics},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+  {journal} {Journal of Financial Markets}\ }\textbf {\bibinfo {volume} {16}},\
+  \bibinfo {pages} {1} (\bibinfo {year} {2013})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Bouchaud}\ \emph {et~al.}(2006)\citenamefont
+  {Bouchaud}, \citenamefont {Kockelkoren},\ and\ \citenamefont
+  {Potters}}]{BouchaudKockelkorenPotters2006}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.-P.}\ \bibnamefont
+  {Bouchaud}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Kockelkoren}},\ and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Potters}},\ }\bibfield  {title} {\bibinfo {title} {Random walks, liquidity
+  molasses and critical response in financial markets},\ }\href
+  {https://doi.org/10.1080/14697680500397623} {\bibfield  {journal} {\bibinfo
+  {journal} {Quantitative Finance}\ }\textbf {\bibinfo {volume} {6}},\ \bibinfo
+  {pages} {115} (\bibinfo {year} {2006})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Gatheral}(2010)}]{Gatheral2010}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
@@ -314,13 +314,6 @@
   {journal} {Nonlinear Processes in Geophysics}\ }\textbf {\bibinfo {volume}
   {24}},\ \bibinfo {pages} {481} (\bibinfo {year} {2017})}\BibitemShut
   {NoStop}%
-\bibitem [{\citenamefont {Rockafellar}(1970)}]{Rockafellar1970}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~T.}\ \bibnamefont
-  {Rockafellar}},\ }\href {https://doi.org/10.1515/9781400873173} {\emph
-  {\bibinfo {title} {Convex Analysis}}}\ (\bibinfo  {publisher} {Princeton
-  University Press},\ \bibinfo {address} {Princeton, NJ},\ \bibinfo {year}
-  {1970})\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Aronszajn}\ and\ \citenamefont
   {Smith}(1961)}]{AronszajnSmith1961}%
   \BibitemOpen
@@ -347,4 +340,11 @@
   }\href@noop {} {\emph {\bibinfo {title} {Fractional Integrals and
   Derivatives: Theory and Applications}}}\ (\bibinfo  {publisher} {Gordon and
   Breach},\ \bibinfo {year} {1993})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Rockafellar}(1970)}]{Rockafellar1970}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~T.}\ \bibnamefont
+  {Rockafellar}},\ }\href {https://doi.org/10.1515/9781400873173} {\emph
+  {\bibinfo {title} {Convex Analysis}}}\ (\bibinfo  {publisher} {Princeton
+  University Press},\ \bibinfo {address} {Princeton, NJ},\ \bibinfo {year}
+  {1970})\BibitemShut {NoStop}%
 \end{thebibliography}%
